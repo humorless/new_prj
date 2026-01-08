@@ -1,0 +1,4 @@
+packages:
+  - git: https://github.com/DataRecce/recce-dbt-package.git
+    revision: f58bbb65e3e47bd44925b9eac0e3d8f32c3da545
+sha1_hash: 4e74b0a5b96aa8c738aeee7cafad2f28fb85ec51
