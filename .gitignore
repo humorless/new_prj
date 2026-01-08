@@ -1,0 +1,5 @@
+output_data.csv
+target/
+dbt_packages/
+logs/
+seeds/
